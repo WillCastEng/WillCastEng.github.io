@@ -35,7 +35,7 @@
     const top = workspace.getBoundingClientRect().top;
     document.body.classList.toggle('projects-browsing', top < innerHeight * .65);
     const listProgress = clamp(-top / Math.max(1, workspace.offsetHeight - innerHeight));
-    track.style.setProperty('--project-progress', `${listProgress * 200}%`);
+    track.style.setProperty('--project-progress', `${listProgress * (chapters.length - 1) * 100}%`);
     track.setAttribute('aria-valuenow', Math.round(listProgress * 100));
     let active = 0;
     chapters.forEach((chapter, index) => { if (chapter.getBoundingClientRect().top < innerHeight * .5) active = index; });
