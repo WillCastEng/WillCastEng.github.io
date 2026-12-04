@@ -24,6 +24,9 @@
             <a href="projects.html#dune-buggy">Dune buggy</a>
             <a href="projects.html#project-02">RC Boat</a>
             <a href="projects.html#project-03">Backyard Foundry</a>
+            <a href="projects.html#mini-dashboard">Car HUD</a>
+            <a href="projects.html#desktop-dashboard">Desktop Dashboard</a>
+            <a href="projects.html#project-vehicles">Project Vehicles</a>
             <a href="projects.html#gifts">Gifts</a>
           </div>
         </div>
@@ -63,9 +66,9 @@
         <a class="project-rail-heading" href="#top">Selected projects <span aria-hidden="true">↗</span></a>
         <div class="project-rail-list">
           <div class="project-scroll-track" role="progressbar" aria-label="Position in project collection" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
-          <nav aria-label="Projects"><a class="project-index-link is-current" href="#dune-buggy"><span>01</span>Dune buggy</a><a class="project-index-link" href="#project-02"><span>02</span>RC Boat</a><a class="project-index-link" href="#project-03"><span>03</span>Backyard Foundry</a><a class="project-index-link" href="#gifts"><span>04</span>Gifts</a></nav>
+          <nav aria-label="Projects"><a class="project-index-link is-current" href="#dune-buggy"><span>01</span>Dune buggy</a><a class="project-index-link" href="#project-02"><span>02</span>RC Boat</a><a class="project-index-link" href="#project-03"><span>03</span>Backyard Foundry</a><a class="project-index-link" href="#mini-dashboard"><span>04</span>Car HUD</a><a class="project-index-link" href="#desktop-dashboard"><span>05</span>Desktop Dashboard</a><a class="project-index-link" href="#project-vehicles"><span>06</span>Project Vehicles</a><a class="project-index-link" href="#gifts"><span>07</span>Gifts</a></nav>
         </div>
-        <p class="project-position"><span id="project-position">01</span> / 04</p>
+        <p class="project-position"><span id="project-position">01</span> / 07</p>
       </aside>
       <div class="project-chapters">
         <section class="project-chapter" id="dune-buggy" aria-labelledby="buggy-title">
@@ -269,8 +272,45 @@
             <figure><img src="Assets/foundry-cast-heart.jpeg" alt="Small heart-shaped metal casting held between fingers" loading="lazy" decoding="async"><figcaption>Heart-shaped casting</figcaption></figure>
           </div>
         </section>
-        <section class="project-chapter gifts-project" id="gifts" aria-labelledby="gifts-title">
+        <section class="project-chapter dashboard-project" id="mini-dashboard" aria-labelledby="mini-dashboard-title">
           <div class="project-chapter-top"><span>04 / Personal projects</span></div>
+          <h2 id="mini-dashboard-title">Car HUD<span>.</span></h2>
+          <p class="dashboard-intro">I built a digital HUD on a Waveshare ESP32-S3 that reads RPM, kV, temperature, and boost over Bluetooth Low Energy (BLE) from an OBD-II dongle. Capacitive touch sensors control the interface, which I developed using Arduino IDE and Codex. The device wakes when the car starts and enters deep sleep when the car shuts off, giving it two weeks between charges.</p>
+          <div class="dashboard-gallery">
+            <figure><img src="Assets/mini-dashboard-testing.jpeg" alt="Dashboard prototype wired up beside a laptop in a parked car" loading="lazy" decoding="async"><figcaption>Testing the display in the car</figcaption></figure>
+            <figure><img src="Assets/mini-dashboard-enclosure.png" alt="CAD rendering of the dashboard enclosure showing the screen and electronics inside" loading="lazy" decoding="async"><figcaption>Enclosure CAD model</figcaption></figure>
+          </div>
+        </section>
+        <section class="project-chapter dashboard-project" id="desktop-dashboard" aria-labelledby="desktop-dashboard-title">
+          <div class="project-chapter-top"><span>05 / Personal projects</span></div>
+          <h2 id="desktop-dashboard-title">Desktop Dashboard<span>.</span></h2>
+          <p class="dashboard-intro">I built a compact Raspberry Pi dashboard that shows an hourly weather forecast and a word of the day over a photo background. Other pages show a calendar and news. The prototype pairs a widescreen display in a custom enclosure with physical buttons wired on a breadboard.</p>
+          <div class="dashboard-gallery">
+            <figure><img src="Assets/desktop-dashboard-display.jpeg" alt="Raspberry Pi and widescreen display showing weather and a word of the day in a blue enclosure" loading="lazy" decoding="async"><figcaption>Weather and word-of-the-day display</figcaption></figure>
+            <figure><div class="dashboard-sideways-frame"><img src="Assets/desktop-dashboard-testing.jpeg" alt="Desktop dashboard connected to a breadboard of push buttons during testing" loading="lazy" decoding="async"></div><figcaption>Testing the display and physical controls</figcaption></figure>
+          </div>
+        </section>
+        <section class="project-chapter vehicles-project" id="project-vehicles" aria-labelledby="project-vehicles-title">
+          <div class="project-chapter-top"><span>06 / Personal projects</span></div>
+          <h2 id="project-vehicles-title">Project Vehicles<span>.</span></h2>
+          <section class="vehicle-build">
+            <h3>1973 Glastron</h3>
+            <p>15-foot boat with a 30 hp Evinrude two-stroke outboard.</p>
+            <div class="dashboard-gallery">
+              <figure><img src="Assets/project-glastron-launch.jpeg" alt="Glastron boat in shallow water beside its trailer" loading="lazy" decoding="async"><figcaption>Glastron at the boat ramp</figcaption></figure>
+              <figure><img src="Assets/project-glastron-outboard.jpeg" alt="Close-up of the outboard with its cover removed and a green component fitted to the carburetor" loading="lazy" decoding="async"><figcaption>Evinrude outboard</figcaption></figure>
+            </div>
+          </section>
+          <section class="vehicle-build">
+            <h3>1974 Honda CB360</h3>
+            <div class="dashboard-gallery">
+              <figure><img src="Assets/project-honda-work.jpeg" alt="Honda CB360 with the seat and fuel tank removed and tools laid out nearby" loading="lazy" decoding="async"><figcaption>Working on the CB360</figcaption></figure>
+              <figure><img src="Assets/project-honda-side.jpeg" alt="Side view of the assembled red Honda CB360" loading="lazy" decoding="async"><figcaption>The assembled CB360</figcaption></figure>
+            </div>
+          </section>
+        </section>
+        <section class="project-chapter gifts-project" id="gifts" aria-labelledby="gifts-title">
+          <div class="project-chapter-top"><span>07 / Personal projects</span></div>
           <div class="gifts-heading">
             <h2 id="gifts-title">Gifts<span>.</span></h2>
             <p>Buying creative and personal gifts is nice, but it is more fun to make the gifts.</p>
@@ -287,6 +327,7 @@
             <figure><div><img src="Assets/gift-hearts.jpeg" alt="Three heart-shaped pieces with red, clear, and gold-colored finishes" loading="lazy" decoding="async"></div><figcaption>Heart-shaped coin cast in Nordic Gold with a resin-printed jewel and case</figcaption></figure>
             <figure><div><img class="gift-photo-sideways" src="Assets/gift-ski-art.jpeg" alt="Wooden silhouettes of a skier and pine trees reflected against a starry background" loading="lazy" decoding="async"></div><figcaption>Spray-painted nightscape with laser-cut trees and a paddleboarder reflected in a still lake</figcaption></figure>
             <figure><div><img src="Assets/gift-painted-lighter.jpeg" alt="Lighter painted with a mountain range beneath a starry sky" loading="lazy" decoding="async"></div><figcaption>Painted Zippo lighter</figcaption></figure>
+            <figure><div><img class="gift-photo-sideways" src="Assets/gift-porsche.jpeg" alt="Laser-cut side profiles of two Porsche 911s on a black backing" loading="lazy" decoding="async"></div><figcaption>Laser-cut MDF Porsche silhouettes · 930 Turbo and 2023 GT3 RS</figcaption></figure>
           </div>
         </section>
       </div>

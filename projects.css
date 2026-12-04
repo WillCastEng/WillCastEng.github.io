@@ -203,18 +203,23 @@
 }
 
 .project-chapter.foundry-project,
+.project-chapter.dashboard-project,
+.project-chapter.vehicles-project,
 .project-chapter.gifts-project {
   min-height: auto;
   padding-block: clamp(72px, 9vw, 110px) 54px;
 }
 
 .foundry-project h2,
+.dashboard-project h2,
+.vehicles-project h2,
 .gifts-project h2 {
   margin: 28px 0 16px;
   font-size: clamp(44px, 7vw, 86px);
 }
 
-.foundry-intro {
+.foundry-intro,
+.dashboard-intro {
   max-width: 640px;
   margin: 0 0 26px;
   color: #ddd;
@@ -251,7 +256,53 @@
   .foundry-gallery figure:first-child { grid-column: 1 / -1; }
 }
 
-.project-scroll-track > span { height: 25%; }
+.project-scroll-track > span { height: calc(100% / 7); }
+
+.vehicle-build {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid #292929;
+}
+
+.vehicle-build h3 {
+  margin: 0 0 10px;
+  font-size: clamp(20px, 2.6vw, 28px);
+  font-weight: 550;
+}
+
+.vehicle-build p { margin: 0 0 14px; color: #aaa; }
+
+.dashboard-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.dashboard-gallery figure { margin: 0; }
+.dashboard-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #111;
+}
+.dashboard-gallery figcaption { margin-top: 8px; color: #aaa; font-size: 13px; }
+
+.dashboard-sideways-frame {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #111;
+}
+
+.dashboard-gallery .dashboard-sideways-frame img {
+  width: 75%;
+  aspect-ratio: 3 / 4;
+  transform: rotate(90deg);
+}
 
 .gifts-heading {
   display: flex;
@@ -298,6 +349,8 @@
 }
 
 @media (max-width: 600px) {
-  .project-scroll-track > span { width: 25%; height: 2px; }
+  .project-rail-list nav { flex-wrap: wrap; }
+  .project-scroll-track > span { width: calc(100% / 7); height: 2px; }
+  .dashboard-gallery { grid-template-columns: 1fr; }
   .gifts-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 10px; }
 }
