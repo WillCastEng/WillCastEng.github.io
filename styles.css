@@ -254,3 +254,34 @@
   .project-course-row-three-media { grid-template-columns: 1fr; }
   .project-course-row-three-media .project-course-gallery { grid-column: 1; }
 }
+
+/* Skills and tools */
+.skills-content{padding-bottom:88px}
+.skills-workspace{display:grid;grid-template-columns:minmax(180px,240px) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:start}
+.skills-rail{position:sticky;top:106px;display:grid;gap:4px;border-left:1px solid var(--line)}
+.skills-rail a{display:block;padding:12px 14px;border-left:2px solid transparent;margin-left:-1px;color:var(--muted);font-size:14px;line-height:1.35}
+.skills-rail a:hover,.skills-rail a[aria-current="location"]{color:var(--ink);border-color:var(--accent)}
+.skills-rail a[aria-current="location"]{background:#eeefeb}
+.skills-chapters{display:grid;gap:22px}
+.skills-card{min-height:clamp(340px,52svh,560px)}
+.skills-card{display:flex;flex-direction:column;padding:clamp(24px,4vw,46px);border:1px solid var(--line);border-radius:24px;background:#fbfbf9}
+.skills-card h2{font-size:clamp(24px,3vw,34px);line-height:1.15;letter-spacing:-.045em;margin-bottom:14px}
+.skills-card p{color:var(--muted);line-height:1.65;margin-bottom:22px}
+.skills-card .course-list{margin-top:auto}
+.skills-evidence{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:24px;font-size:14px;font-weight:600}
+.skills-evidence a{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}
+@media(max-width:730px){
+  .skills-content{padding-bottom:60px}
+  .skills-workspace{display:block}
+  .skills-rail{top:71px;z-index:5;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 6px;margin-bottom:18px;padding-block:4px;background:var(--paper);border:0;border-bottom:1px solid var(--line)}
+  .skills-rail a{margin:0;padding:8px 6px;font-size:12px}
+  .skills-card{scroll-margin-top:94px}
+}
+@media(max-width:400px){
+  .header .nav{width:calc(100% - 24px);height:auto;min-height:70px;flex-wrap:wrap;gap:0;padding-top:8px}
+  .section-nav{flex:1 0 100%;justify-content:space-between;gap:4px}
+  .section-nav .nav-item{gap:2px}
+  .section-nav .nav-tab-link,.section-nav>.nav-home{font-size:10px}
+  .skills-rail{top:89px}
+  html{scroll-padding-top:100px}
+}

@@ -78,3 +78,32 @@ sectionNav.addEventListener('click', event => {
   }
   closeNavigation();
 });
+
+const skillsRail = document.querySelector('.skills-rail');
+if (skillsRail) {
+  const sectionLinks = Array.from(skillsRail.querySelectorAll('a'));
+  const sections = sectionLinks.map(link => document.getElementById(link.hash.slice(1)));
+
+  function updateCurrentSkill() {
+    const headerBottom = document.querySelector('.header').getBoundingClientRect().bottom;
+    const railBottom = getComputedStyle(skillsRail).borderBottomStyle === 'solid'
+      ? skillsRail.getBoundingClientRect().bottom
+      : headerBottom;
+    const readingLine = Math.max(headerBottom, railBottom) + 40;
+    let active = 0;
+    sections.forEach((section, index) => {
+      if (section.getBoundingClientRect().top <= readingLine) active = index;
+    });
+    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
+      active = sections.length - 1;
+    }
+    sectionLinks.forEach((link, index) => {
+      if (index === active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+
+  window.addEventListener('scroll', updateCurrentSkill, { passive: true });
+  window.addEventListener('resize', updateCurrentSkill);
+  updateCurrentSkill();
+}
